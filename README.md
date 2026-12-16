@@ -1,44 +1,46 @@
 # Skywave Dark
 
-日本語 · [English](README.en.md)
+English · [日本語](README.ja.md)
 
-深い紺色の背景に淡い青白の文字とスカイブルーのアクセントを合わせた [Omarchy](https://omarchy.org/) 用のダークテーマです。静止画と動画を合わせて10種類の壁紙を収録しています。
+Skywave Dark is a dark theme for [Omarchy](https://omarchy.org/) with pale blue text and sky-blue accents on a deep navy background. It includes ten wallpapers, both still and animated.
 
 [Skywave Light](https://github.com/k-noguchi0502/omarchy-skywave-light-theme) · [Skywave Icons](https://github.com/k-noguchi0502/omarchy-skywave-icons)
 
-![Skywave Dark のデスクトップ](preview.png)
+![Skywave Dark desktop](preview.png)
 
-## インストール
+## Installation
 
-Omarchy 4.6.1 向けです。インストールするとテーマが適用されます。同名のテーマを手動で編集している場合は、先に `~/.config/omarchy/themes/skywave-dark` をバックアップしてください。
+Designed for Omarchy 4.6.1. The command below installs and applies the theme. If you've customized an existing installation, back up `~/.config/omarchy/themes/skywave-dark` first.
 
 ```sh
 omarchy theme install https://github.com/k-noguchi0502/omarchy-skywave-dark-theme.git
 ```
 
-導入済みのテーマに戻すには `omarchy theme set skywave-dark` を実行します。アイコンパックは別途インストールできます。
+To switch back to Skywave Dark after installation, run `omarchy theme set skywave-dark`. The icon pack is optional and installs separately.
 
-## 壁紙
+## Wallpapers
 
-![Skywave Dark の壁紙10種類。上段左から順に表示](wallpapers.jpg)
+![Ten Skywave Dark wallpapers, in order from left to right, starting at the top](wallpapers.jpg)
 
-`omarchy theme bg-switcher` で一覧から選択、`omarchy theme bg next` で次の壁紙に切り替えます。ライト版も同じ並び順です。
+Run `omarchy theme bg-switcher` to choose a wallpaper or `omarchy theme bg next` to cycle to the next one. Skywave Light uses the same order.
 
-| 壁紙 | 表示 |
+| Wallpaper | Description |
 | --- | --- |
-| Omarchy Wave | 3.2秒のイントロの後に4Kの静止画 |
-| Omarchy Wave Motion | 対角の波が動く4K動画（40秒） |
-| Omarchy Wave Logo | 波に合わせてロゴの文字と色帯も動く4K動画（40秒） |
-| Tidal | 6.5秒のイントロと12秒のループ |
-| Glass Orbit | 光を透かすガラスの球体（4K静止画） |
-| Blue Silk | 濃紺に青い光の曲線を重ねた静止画 |
-| Sky Current | 光の糸が流れる動画（2560×1440、20秒） |
-| Blue Swell | 青い波と水しぶき（4K静止画） |
-| Moonlit Lake | 湖面の反射が揺れる動画（2560×1440、20秒） |
-| Misty Peaks | 霧の山並みと針葉樹の森（4K静止画） |
+| Omarchy Wave | A 3.2-second intro followed by a 4K still |
+| Omarchy Wave Motion | Waves move in opposite corners (4K video, 40 seconds) |
+| Omarchy Wave Logo | The letters rise and fall as bands of color flow across the logo (4K video, 40 seconds) |
+| Tidal | A 6.5-second intro followed by a 12-second loop |
+| Glass Orbit | Translucent glass spheres (4K still) |
+| Blue Silk | Glowing blue curves on a deep navy background (still) |
+| Sky Current | Flowing strands of light (2560 × 1440 video, 20 seconds) |
+| Blue Swell | Blue waves and sea spray (4K still) |
+| Moonlit Lake | Reflections ripple across the lake (2560 × 1440 video, 20 seconds) |
+| Misty Peaks | Misty mountain ridges and evergreen forests (4K still) |
 
-イントロの有無は Omarchy の設定に従います。壁紙本体は [`backgrounds/`](backgrounds/)、対応するイントロとループはその中の `intros/` と `loops/` にあります。
+Omarchy's settings control whether intros play. The wallpapers are in [`backgrounds/`](backgrounds/), with matching clips in the `intros/` and `loops/` subdirectories.
 
-## クレジット
+## Credits
 
-Omarchy Wave のロゴには [Omarchy のワードマーク](https://omarchy.jp/brand/omarchy-wordmark.svg) を使用しています。Tidal は White の動画、Blue Silk は Lupine の `04-elegant-blue-wave.webp` をもとに、Skywave Light からダーク版の配色に調整しました。[Omarchy 由来の素材に関するライセンス](LICENSE-Omarchy)
+Omarchy Wave uses the [Omarchy wordmark](https://omarchy.jp/brand/omarchy-wordmark.svg). Tidal and Blue Silk are dark adaptations of their Skywave Light counterparts, based on the White theme's video and the Lupine theme's `04-elegant-blue-wave.webp`, respectively.
+
+[License for assets derived from Omarchy](LICENSE-Omarchy)
