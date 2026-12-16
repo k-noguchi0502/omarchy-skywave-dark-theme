@@ -1,5 +1,7 @@
 # Skywave Dark
 
+日本語 · [English](README.en.md)
+
 深い紺色の背景に淡い青白の文字とスカイブルーのアクセントを合わせた [Omarchy](https://omarchy.org/) 用のダークテーマです。静止画と動画を合わせて10種類の壁紙を収録しています。
 
 [Skywave Light](https://github.com/k-noguchi0502/omarchy-skywave-light-theme) · [Skywave Icons](https://github.com/k-noguchi0502/omarchy-skywave-icons)
